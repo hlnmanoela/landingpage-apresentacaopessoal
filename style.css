@@ -1,0 +1,57 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #122C4F;
+    color: #122C4F;
+}
+
+header {
+    background-color: #F5EFEB;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5em;
+}
+
+header p {
+    font-size: 1.2em;
+    margin-top: 10px;
+}
+
+.bio {
+    padding: 30px 20px;
+    max-width: 600px;
+    margin: auto;
+    text-align: center;
+}
+
+.bio h2 {
+    font-size: 1.8em;
+    margin-bottom: 10px;
+}
+
+.botao {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    background-color: #122C4F;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background 0.3s;
+}
+
+.botao:hover {
+    background-color: #122C4F;
+}
+
+footer {
+    background-color: #122C4F;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 0.9em;
+}
